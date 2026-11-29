@@ -73,6 +73,6 @@
       ]
     }
   ],
-  "portals": { "NEO_EDEN": "Neo Eden", "RETURN": "" },
+  "portals": { "NEO_EDEN": "Neo Eden", "ONYXS_CASTLE": "Raphael's Castle", "RETURN": "" },
   "unmodelledPortal": { "area": "Radiant Isles", "portal": "NEO_EDEN" }
 }
