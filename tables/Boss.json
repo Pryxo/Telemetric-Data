@@ -848,7 +848,7 @@
       "dungeon": "Valley Of The Lost",
       "bossBarHash": -77383762,
       "drops": [
-        { "name": "Eternal Maw", "chance": 1.0, "rarity": "voidbound" },
+        { "name": "Eternal Maw", "chance": 1.0, "id": "telos:misc/maw", "rarity": "voidbound", "shiny": true },
         { "name": "Plan B", "chance": 0.6, "id": "telos:ability/star/ut-plan", "rarity": "bloodshot", "shiny": true },
         { "name": "All For One", "chance": 0.6, "id": "telos:ability/scripture/ut-one", "rarity": "bloodshot", "shiny": true },
         { "name": "Desperado", "chance": 0.6, "id": "telos:ability/bomb/ut-desperado", "rarity": "bloodshot", "shiny": true },
