@@ -1,6 +1,10 @@
 {
   "categories": [
     {
+      "key": "party",
+      "patterns": ["^Party › [^ :]+: "]
+    },
+    {
       "key": "guild",
       "patterns": ["\\[Guild\\]"]
     },
@@ -48,6 +52,7 @@
       "channel": "default",
       "shown": false
     },
+    { "name": "Party", "category": "party", "shown": true },
     { "name": "Callouts", "category": "callouts", "shown": true },
     { "name": "Group", "category": "group", "channel": "group", "shown": false },
     { "name": "Guild", "category": "guild", "channel": "guild", "shown": true },
