@@ -871,7 +871,7 @@
         "readyText": "Open"
       },
       "drops": [
-        { "name": "Fractured Nihility", "chance": 1.0, "rarity": "voidbound" },
+        { "name": "Fractured Nihility", "chance": 1.0, "id": "telos:misc/nihility", "rarity": "voidbound", "shiny": true },
         { "name": "Event Horizon", "chance": 0.6, "id": "telos:ability/orb/ut-horizon", "rarity": "bloodshot", "shiny": true },
         { "name": "Oblivion's Reach", "chance": 0.6, "id": "telos:ability/emblem/ut-oblivion", "rarity": "bloodshot" },
         { "name": "Shadow Silk", "chance": 0.6, "id": "telos:armour/magical/leggings/ut-shadow", "rarity": "bloodshot" },
