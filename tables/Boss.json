@@ -764,7 +764,7 @@
         { "name": "Final Destination", "chance": 0.6, "id": "telos:weapon/staff/ut-destination", "rarity": "bloodshot", "shiny": true },
         { "name": "Oracle's End", "chance": 0.6, "id": "telos:weapon/bow/ut-oracle", "rarity": "bloodshot", "shiny": true },
         { "name": "Crown Of Ethereal Radiance", "chance": 0.6, "id": "telos:armour/heavy/helmet/ut-crown", "rarity": "bloodshot", "shiny": true },
-        { "name": "The Pendant of Sin", "chance": 0.6, "rarity": "unholy" },
+        { "name": "The Pendant of Sin", "chance": 0.6, "id": "telos:misc/pendant", "rarity": "unholy", "shiny": true },
         { "name": "Lumine", "chance": 0.2, "id": "telos:pet/shatters" },
         { "name": "Astralflare", "chance": 0.2, "id": "telos:mount/shatters" }
       ]
@@ -824,7 +824,7 @@
         { "name": "Fractured Firmament", "chance": 0.6, "id": "telos:weapon/sceptre/ut-firmament", "rarity": "bloodshot", "shiny": true },
         { "name": "Nachash Of The First Lie", "chance": 0.6, "id": "telos:weapon/katana/ut-nachash", "rarity": "bloodshot", "shiny": true },
         { "name": "Forbidden Fleece", "chance": 0.6, "id": "telos:armour/light/chestplate/ut-forbidden", "rarity": "bloodshot", "shiny": true },
-        { "name": "Charm of Blasphemy", "chance": 0.6, "rarity": "unholy" },
+        { "name": "Charm of Blasphemy", "chance": 0.6, "id": "telos:misc/blasphemy", "rarity": "unholy" , "shiny": true },
         { "name": "Cheracube", "chance": 0.2, "id": "telos:pet/neo_eden" },
         { "name": "Ezekyros", "chance": 0.2, "id": "telos:mount/neo_eden" }
       ]
@@ -944,7 +944,7 @@
         { "name": "Feathers Of The Seraph", "chance": 0.6, "id": "telos:ability/kunai/ut-feathers", "rarity": "bloodshot", "shiny": true },
         { "name": "Seraph's Essence", "chance": 0.6, "id": "telos:ability/orb/ut-essence", "rarity": "bloodshot", "shiny": true },
         { "name": "Empyrean Epitome", "chance": 0.6, "id": "telos:ability/skull/ut-epitome", "rarity": "bloodshot", "shiny": true },
-        { "name": "The Holy Cross", "chance": 0.6, "rarity": "unholy" },
+        { "name": "The Holy Cross", "chance": 0.6, "id": "telos:misc/cross", "rarity": "unholy", "shiny": true },
         { "name": "Thanatos", "chance": 0.2, "id": "telos:pet/celestials_province" },
         { "name": "Seraphix", "chance": 0.2, "id": "telos:mount/celestials_province" }
       ]
