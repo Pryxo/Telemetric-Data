@@ -820,7 +820,7 @@
       "dungeon": "Neo Eden",
       "bossBarHash": -132588532,
       "drops": [
-        { "name": "Serpent's Soul^", "chance": 0.6, "id": "telos:armour/light/boots/ut-serpents", "rarity": "bloodshot"},
+        { "name": "Serpent's Soul", "chance": 0.6, "id": "telos:armour/light/boots/ut-serpents", "rarity": "bloodshot", "puzzle": ["has defeated the edenic warriors in the edenic barracks battle room", "has solved the edenic light puzzle"] },
         { "name": "Fractured Firmament", "chance": 0.6, "id": "telos:weapon/sceptre/ut-firmament", "rarity": "bloodshot", "shiny": true },
         { "name": "Nachash Of The First Lie", "chance": 0.6, "id": "telos:weapon/katana/ut-nachash", "rarity": "bloodshot", "shiny": true },
         { "name": "Forbidden Fleece", "chance": 0.6, "id": "telos:armour/light/chestplate/ut-forbidden", "rarity": "bloodshot", "shiny": true },
@@ -885,7 +885,7 @@
       "dungeon": "Dreadwood Thicket",
       "bossBarHash": 230903377,
       "drops": [
-        { "name": "Decaying Sollerets^", "chance": 2, "id": "telos:armour/heavy/boots/ut-decaying", "rarity": "royal"},
+        { "name": "Decaying Sollerets", "chance": 2, "id": "telos:armour/heavy/boots/ut-decaying", "rarity": "royal", "puzzle": "has completed the * room" },
         { "name": "Usnea", "chance": 0.6, "id": "telos:ability/skull/ut-usnea", "rarity": "bloodshot", "shiny": true },
         { "name": "Nature's Gift", "chance": 0.6, "id": "telos:armour/light/boots/ut-nature", "rarity": "bloodshot", "shiny": true },
         { "name": "Spiritbloom Gown", "chance": 0.6, "id": "telos:armour/magical/chestplate/ut-spiritbloom", "rarity": "bloodshot", "shiny": true },
