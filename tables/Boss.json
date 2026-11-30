@@ -812,7 +812,7 @@
       "drops": [
         { "name": "Prominence", "chance": 0.6, "id": "telos:weapon/sword/ut-prominence", "rarity": "bloodshot", "shiny": true },
         { "name": "Flames Of Pentecost", "chance": 0.6, "id": "telos:weapon/staff/ut-pentecost", "rarity": "bloodshot", "shiny": true },
-        { "name": "Dauntless Inferno", "chance": 0.6, "id": "telos:armour/heavy/boots/ut-inferno", "rarity": "bloodshot" }
+        { "name": "Dauntless Inferno", "chance": 0.6, "id": "telos:armour/heavy/boots/ut-inferno", "rarity": "bloodshot", "shiny": true }
       ]
     },
     {
@@ -820,7 +820,7 @@
       "dungeon": "Neo Eden",
       "bossBarHash": -132588532,
       "drops": [
-        { "name": "Serpent's Soul", "chance": 0.6, "id": "telos:armour/light/boots/ut-serpents", "rarity": "bloodshot", "puzzle": ["has defeated the edenic warriors in the edenic barracks battle room", "has solved the edenic light puzzle"] },
+        { "name": "Serpent's Soul", "chance": 0.6, "id": "telos:armour/light/boots/ut-serpents", "rarity": "bloodshot", "shiny": true , "puzzle": ["has defeated the edenic warriors in the edenic barracks battle room", "has solved the edenic light puzzle"] },
         { "name": "Fractured Firmament", "chance": 0.6, "id": "telos:weapon/sceptre/ut-firmament", "rarity": "bloodshot", "shiny": true },
         { "name": "Nachash Of The First Lie", "chance": 0.6, "id": "telos:weapon/katana/ut-nachash", "rarity": "bloodshot", "shiny": true },
         { "name": "Forbidden Fleece", "chance": 0.6, "id": "telos:armour/light/chestplate/ut-forbidden", "rarity": "bloodshot", "shiny": true },
@@ -874,8 +874,8 @@
       "drops": [
         { "name": "Fractured Nihility", "chance": 1.0, "id": "telos:misc/nihility", "rarity": "voidbound", "shiny": true },
         { "name": "Event Horizon", "chance": 0.6, "id": "telos:ability/orb/ut-horizon", "rarity": "bloodshot", "shiny": true },
-        { "name": "Oblivion's Reach", "chance": 0.6, "id": "telos:ability/emblem/ut-oblivion", "rarity": "bloodshot" },
-        { "name": "Shadow Silk", "chance": 0.6, "id": "telos:armour/magical/leggings/ut-shadow", "rarity": "bloodshot" },
+        { "name": "Oblivion's Reach", "chance": 0.6, "id": "telos:ability/emblem/ut-oblivion", "rarity": "bloodshot", "shiny": true },
+        { "name": "Shadow Silk", "chance": 0.6, "id": "telos:armour/magical/leggings/ut-shadow", "rarity": "bloodshot", "shiny": true },
         { "name": "Shadow Chirp", "chance": 0.2, "id": "telos:pet/tenebris" },
         { "name": "Dreadspire Drake", "chance": 0.2, "id": "telos:mount/tenebris" }
       ]
@@ -914,7 +914,7 @@
       "dungeon": "Celestial's Province",
       "bossBarHash": -1622067598,
       "drops": [
-        { "name": "Repentance", "chance": 0.25, "id": "telos:armour/magical/boots/ut-repentance", "rarity": "bloodshot", "mob": "Deimos" },
+        { "name": "Repentance", "chance": 0.25, "id": "telos:armour/magical/boots/ut-repentance", "rarity": "bloodshot", "mob": "Deimos", "shiny": true },
         { "name": "Visage Of The Night", "chance": 0.6, "id": "telos:ability/emblem/ut-visage", "rarity": "bloodshot", "shiny": true },
         { "name": "Baphomet's Bomb", "chance": 0.6, "id": "telos:ability/bomb/ut-baphomet", "rarity": "bloodshot", "shiny": true },
         { "name": "Blood Of The Heretics", "chance": 0.6, "id": "telos:ability/poison/ut-heretics", "rarity": "bloodshot", "shiny": true }
