@@ -64,6 +64,7 @@
     "STATUS-WARDEN": { "Name": "Warden", "icon": "telos:material/boss/warden", "category": "Kills" },
     "STATUS-ZHUM": { "Name": "Zhum", "icon": "telos:material/bosses/zhum", "category": "Kills" },
     "STATUS-AUREHOG": { "Name": "Aurehog", "icon": "telos:material/boss/aurehog", "category": "Kills" },
+    "STATUS-UNREST": { "Name": "Unrest", "icon": "telos:material/bosses/unrest", "category": "Kills" },
     "STATUS-LUNA": { "Name": "Luna", "icon": "telos:material/boss/luna", "category": "Kills" },
     "STATUS-MALTHAR": { "Name": "Malthar", "icon": "telos:material/bosses/malthar", "category": "Kills" },
     "STATUS-AETHERIS": { "Name": "Aetheris", "icon": "telos:material/bosses/aetheris", "category": "Kills" },
