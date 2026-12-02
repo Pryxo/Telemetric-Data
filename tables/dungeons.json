@@ -20,5 +20,8 @@
     "Neo Eden",
     "Tenebris",
     "Dreadwood Thicket"
+  ],
+  "treasureModels": [
+    "troom"
   ]
 }
