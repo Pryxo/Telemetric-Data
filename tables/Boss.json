@@ -33,7 +33,7 @@
         { "x": 570, "y": 205, "z": -134 }
       ],
       "drops": [
-        { "name": "Leafal Star", "chance": 33.0, "rarity": "irradiated" },
+        { "name": "Leafal Star", "chance": 33.0, "rarity": "irradiated", "shiny": true },
         { "name": "Rooted Identity", "chance": 33.0, "id": "telos:armour/light/helmet/ut-rooted", "rarity": "irradiated" }
       ]
     },
@@ -58,7 +58,7 @@
       ],
       "drops": [
         { "name": "Icy Grasp", "chance": 10.0, "id": "telos:weapon/katana/ut-grasp", "rarity": "gilded" },
-        { "name": "Frozen Bearhide", "chance": 10.0, "id": "telos:armour/light/chestplate/ut-bearhide", "rarity": "gilded" }
+        { "name": "Frozen Bearhide", "chance": 10.0, "id": "telos:armour/light/chestplate/ut-bearhide", "rarity": "gilded", "shiny": true }
       ]
     },
     {
@@ -399,7 +399,7 @@
       "bossBarHash": -167372549,
       "drops": [
         { "name": "Blunder Bow", "chance": 33.0, "id": "telos:weapon/bow/ut-blunder", "rarity": "irradiated", "shiny": true },
-        { "name": "Scripture Of Lost Treasure", "chance": 33.0, "id": "telos:ability/scripture/ut-treasure", "rarity": "irradiated" },
+        { "name": "Scripture Of Lost Treasure", "chance": 33.0, "id": "telos:ability/scripture/ut-treasure", "rarity": "irradiated", "shiny": true },
         { "name": "Slime Archer", "chance": 2.0, "id": "telos:pet/skull_cavern" },
         { "name": "Golden Stallion", "chance": 2.0, "id": "telos:mount/skull_cavern" }
       ]
@@ -467,7 +467,7 @@
       "dungeon": "Secluded Woodland",
       "bossBarHash": 291455870,
       "drops": [
-        { "name": "Flora Boots", "chance": 33.0, "id": "telos:armour/magical/boots/ut-flora", "rarity": "irradiated" },
+        { "name": "Flora Boots", "chance": 33.0, "id": "telos:armour/magical/boots/ut-flora", "rarity": "irradiated", "shiny": true },
         { "name": "Cross Grass Dagger", "chance": 33.0, "id": "telos:weapon/dagger/ut-grass", "rarity": "irradiated", "shiny": true },
         { "name": "Overgrown Orb", "chance": 33.0, "id": "telos:ability/orb/ut-overgrown", "rarity": "irradiated" },
         { "name": "Undead Ent", "chance": 2.0, "id": "telos:pet/secluded_woodland" },
