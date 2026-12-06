@@ -73,6 +73,6 @@
       ]
     }
   ],
-  "portals": { "NEO_EDEN": "Neo Eden", "ONYXS_CASTLE": "Raphael's Castle", "SHATTERS": "Rustborn Kingdom", "SHATTERS2": "Rustborn Kingdom Part 2", "SHATTERS3": "Rustborn Kingdom Part 3", "HARDMODE_CELESTIALS_PROVINCE": "Seraph's Domain", "HARDMODE_SHATTERS": "Dawn of Creation", "RETURN": "" },
+  "portals": { "NEO_EDEN": "Neo Eden", "ONYXS_CASTLE": "Raphael's Castle", "ONYXS_CASTLE2": "Raphael's Chamber", "SHATTERS": "Rustborn Kingdom", "SHATTERS2": "Rustborn Kingdom Part 2", "SHATTERS3": "Rustborn Kingdom Part 3", "HARDMODE_CELESTIALS_PROVINCE": "Seraph's Domain", "HARDMODE_SHATTERS": "Dawn of Creation", "RETURN": "" },
   "unmodelledPortal": { "area": "Radiant Isles", "portal": "NEO_EDEN" }
 }
