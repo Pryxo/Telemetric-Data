@@ -2,134 +2,253 @@
   "bosses": {
     "Brakk": [
       "Brakk has been defeated.*",
-      "Brakk has spawned at .*"
+      "Brakk has spawned at .*",
+      "\\[Brakk\\] .*"
     ],
     "Grimleaf": [
       "Grimleaf has been defeated.*",
-      "Grimleaf has spawned at .*"
+      "Grimleaf has spawned at .*",
+      "\\[Grimleaf\\] .*"
     ],
     "Hellmesh": [
       "Hellmesh has been defeated.*",
-      "Hellmesh has spawned at .*"
+      "Hellmesh has spawned at .*",
+      "\\[Hellmesh\\] .*",
+      ".*FORCE INITIATING SLEEP CYCLE.*"
     ],
     "Nocs": [
       "Nocs has been defeated.*",
-      "Nocs has spawned at .*"
+      "Nocs has spawned at .*",
+      "\\[Nocs\\] .*"
     ],
     "Gravesbane": [
       "Gravesbane has been defeated.*",
-      "Gravesbane has spawned at .*"
+      "Gravesbane has spawned at .*",
+      "\\[Gravesbane\\] .*"
     ],
     "Chungus": [
       "Chungus has been defeated.*",
       "Chungus has spawned at .*",
-      "\\[Chungus\\] The void strengthens me, .+!"
+      "\\[Chungus\\] .*"
     ],
     "Illarius": [
       "Illarius has been defeated.*",
       "Illarius has spawned at .*",
-      "\\[Illarius\\] Don't send me back to Loa, .+!"
+      "\\[Illarius\\] .*"
     ],
     "Astaroth": [
       "Astaroth has been defeated.*",
       "Astaroth has spawned at .*",
-      "\\[Astaroth\\] Your futile struggles are mere entertainment for the denizens of the void, .+"
+      "\\[Astaroth\\] .*"
     ],
     "Glumi": [
       "Glumi has been defeated.*",
       "Glumi has spawned at .*",
-      "\\[Glumi\\] You will not access the sacred caverns, .+!"
+      "\\[Glumi\\] .*"
     ],
     "Lotil": [
       "Lotil has been defeated.*",
       "Lotil has spawned at .*",
-      "\\[Lotil\\] You will NOT take my symbolic shield away from me, .+!"
+      "\\[Lotil\\] .*"
     ],
     "Tidol": [
       "Tidol has been defeated.*",
       "Tidol has spawned at .*",
-      "\\[Tidol\\] Face my trident, .+!"
+      "\\[Tidol\\] .*"
     ],
     "Valus": [
       "Valus has been defeated.*",
       "Valus has spawned at .*",
-      "\\[Valus\\] You are not worthy of joining our worship, .+!"
+      "\\[Valus\\] .*"
     ],
     "Anubis": [
       "Anubis has been defeated.*",
       "Anubis has spawned at .*",
-      "\\[Anubis\\] You will not disturb their peace, .+!"
+      "\\[Anubis\\] .*"
     ],
     "Hollowbane": [
       "Hollowbane has been defeated.*",
       "Hollowbane has spawned at .*",
-      "\\[Hollowbane\\] Hollow is your fate, as it is mine .+!"
+      "\\[Hollowbane\\] .*"
     ],
     "Claus": [
       "Claus has been defeated.*",
       "Claus has spawned at .*",
-      "\\[Claus\\] The only sleighing happening here is YOU, .+!"
+      "\\[Claus\\] .*"
     ],
     "Luna": [
       "Luna has been defeated.*",
-      "Luna has spawned at .*"
+      "Luna has spawned at .*",
+      "\\[Luna\\] .*"
     ],
     "Aurehog": [
       "Aurehog has been defeated.*",
-      "Aurehog has spawned at .*"
+      "Aurehog has spawned at .*",
+      "\\[Aurehog\\] .*"
     ],
     "Cog Sentinel": [
       "Cog Sentinel has been defeated.*",
       "Cog Sentinel has spawned at .*",
+      "\\[Cog Sentinel\\] .*",
       "\\(\\d+/\\d+\\) Cog Stabilisers destroyed",
       "A tear in reality reveals the entrance to a hidden sanctuary.?"
     ],
     "Oozul": [
       "Oozul has been defeated.*",
-      "Oozul has spawned at .*"
+      "Oozul has spawned at .*",
+      "\\[Oozul\\] .*"
     ],
     "Warden": [
       "Warden has been defeated.*",
       "Warden has spawned at .*",
-      "\\[Warden\\] Look at it, .+\\. This battle standard is all I have left to honour my fallen brethren\\.",
-      "\\[Warden\\] The flag flies once more\\.",
-      "\\[Warden\\] Remember us, warriors\\."
+      "\\[Warden\\] .*"
     ],
     "Herald": [
       "Herald has been defeated.*",
       "Herald has spawned at .*",
-      "\\[Herald\\] The flames cast deep shadows, .+\\. There’s a tragic tale within them, growing darker the further you stray\\.",
-      "\\[Herald\\] The torch burns bright\\.",
-      "\\[Herald\\] Never let go of the light\\."
+      "\\[Herald\\] .*"
     ],
     "Reaper": [
       "Reaper has been defeated.*",
       "Reaper has spawned at .*",
-      "\\[Reaper\\] We never knew what fate had in store for us, .+\\. And yet, dead men tell no tales\\.",
-      "\\[Reaper\\] The spectres watch closely\\.",
-      "\\[Reaper\\] So we shall persist in spirit\\."
+      "\\[Reaper\\] .*"
     ],
     "Defender": [
       "Defender has been defeated.*",
       "Defender has spawned at .*",
-      "\\[Defender\\] I stood for honor, but honor was my undoing .+!",
-      "\\[Defender\\] \\.\\.\\."
+      "\\[Defender\\] .*",
+      "=.{0,3}Seraphim.{0,3}= .*"
+    ],
+    "Champions of Raphael": [
+      "\\[Orion\\] .*",
+      "\\[Osiris\\] .*",
+      "The final champion of Raphael enrages\\.*",
+      "The Champions of Raphael have been defeated!",
+      "A Portal to Raphael's Chamber has appeared\\.*"
     ],
     "Raphael": [
       "Raphael has been defeated.*",
-      "Raphael has spawned at .*"
+      "Raphael has spawned at .*",
+      "\\S*\\s*ʀᴀᴘʜᴀᴇʟ 🗩 .*",
+      "A portal to Raph's Castle has opened in .+"
+    ],
+    "Deimos": [
+      "\\S*\\s*ᴅᴇɪᴍᴏꜱ 🗩 .*"
+    ],
+    "Asmodeus": [
+      "\\S*\\s*ᴀꜱᴍᴏᴅᴇᴜꜱ 🗩 .*"
+    ],
+    "Seraphim": [
+      "\\S*\\s*ꜱᴇʀᴀᴘʜɪᴍ 🗩 .*"
+    ],
+    "Solarflare": [
+      "Solarflare has been defeated.*",
+      "\\[Solarflare\\] .*",
+      "An aviary egg has cracked open! \\(\\d+/\\d+\\)"
+    ],
+    "Sylvaris": [
+      "Sylvaris has been defeated.*",
+      "\\[Sylvaris\\] .*",
+      "\\[Dreadwood Civilian\\] .*",
+      "\\[!\\] You have completed the .+ and activated a gate lantern!"
     ],
     "Voided Omnipotent": [
       "Voided Omnipotent has been defeated.*",
       "Voided Omnipotent has spawned at .*",
+      "\\[Voided Omnipotent\\] .*",
       "\\(\\d+/\\d+\\) Void Crystals shattered",
       "A portal to Tenebris has opened in .+"
     ]
   },
-  "misc": [
-    "Auction items have been updated\\.",
-    "Auto-sell earnings: .*",
-    "\\+.* Fame gained!.*",
-    "(?:[A-Za-z' ]{1,40})?[^A-Za-z0-9:\\n]*Bonus (?:dungeon )?chest has (?:spawned|been unlocked)[^\\n]*(?:\\n[^\\n]*)?"
-  ]
+  "misc": {
+    "Auction updates": [
+      "Auction items have been updated\\."
+    ],
+    "Auto-sell earnings": [
+      "Auto-sell earnings: .*"
+    ],
+    "Fame gained": [
+      "\\+.+ Fame gained!.*"
+    ],
+    "Level up": [
+      "You have reached level \\d+!"
+    ],
+    "Quest progress": [
+      "Quest '.+' is now \\d+/\\d+\\."
+    ],
+    "Daily quests": [
+      ".?Daily Quest Complete!.?",
+      "You have claimed today's daily quests!.*"
+    ],
+    "Rewards to claim": [
+      "✦ You have rewards to claim! ✦.*"
+    ],
+    "Ragnar (quest NPC)": [
+      "\\S*\\s*ʀᴀɢɴᴀʀ 🗩 .*"
+    ],
+    "Bonus chest": [
+      "Bonus dungeon chest has spawned!.*",
+      ".+ Bonus chest has been unlocked!.*"
+    ],
+    "Boss kill summary": [
+      "\\s*.*☠ .+ ☠.*Defeated .*"
+    ],
+    "All boss spawns": [
+      ".+ has spawned at .+"
+    ],
+    "All boss defeats": [
+      ".+ has been defeated(?: \\(\\d+/\\d+\\)|!)"
+    ],
+    "Loot drops": [
+      "(?:\\[[^\\]]+\\] )?\\S+ \\w{3,16} got .+ from .+"
+    ],
+    "Death messages": [
+      "\\[\\S* ?Lvl \\d+ [A-Za-z ]+\\].+ in .+\\."
+    ],
+    "Dungeon countdown": [
+      "Dungeon activating in \\d+",
+      "Dungeon activated"
+    ],
+    "Return portal": [
+      "Return portal activating in \\d+",
+      "Return teleportation cancelled"
+    ],
+    "Sending you to …": [
+      "Sending you to .+"
+    ],
+    "Teleported to …": [
+      "Teleported to .+\\."
+    ],
+    "Teleport cooldown": [
+      "You need to wait \\d+ more seconds? before teleporting again\\."
+    ],
+    "Command not allowed here": [
+      "You cannot use this command here\\.",
+      "You cannot teleport to or from a dungeon\\."
+    ],
+    "Restart warnings": [
+      "The (?:Servers|Hubs) are restarting in .+"
+    ],
+    "Trap maximum reached": [
+      "Trap maximum reached"
+    ],
+    "Jump / abilities disabled": [
+      "Your jump is disabled for the rest of the fight\\.",
+      "Your abilities are disabled for the rest of this phase\\.*"
+    ],
+    "Dreadwood room hints": [
+      "\\[!\\] .*"
+    ],
+    "Tower defense": [
+      "You have selected the .+ Tower\\..*",
+      "You cannot place towers .+",
+      "You succesfully upgraded the .+",
+      "You need \\d+ coins to upgrade this tower.*",
+      "This tower costs .+"
+    ],
+    "Blank lines & banners": [
+      "\\s*",
+      "\\s*\\S\\s*"
+    ]
+  }
 }
