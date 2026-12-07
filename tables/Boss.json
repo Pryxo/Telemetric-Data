@@ -33,7 +33,7 @@
         { "x": 570, "y": 205, "z": -134 }
       ],
       "drops": [
-        { "name": "Leafal Star", "chance": 33.0, "rarity": "irradiated", "shiny": true },
+        { "name": "Leafal Star", "chance": 33.0, "id": "telos:ability/star/ut-leafal", "rarity": "irradiated", "shiny": true },
         { "name": "Rooted Identity", "chance": 33.0, "id": "telos:armour/light/helmet/ut-rooted", "rarity": "irradiated" }
       ]
     },
