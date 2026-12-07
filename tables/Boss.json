@@ -82,7 +82,7 @@
       "tracker": { "call": "The void strengthens me, (?<player>.+)!" },
       "drops": [
         { "name": "Carrot On A Stick", "chance": 2.0, "id": "telos:weapon/katana/ut-carrot", "rarity": "royal" },
-        { "name": "Spring Seasoned Skull", "chance": 2.0, "id": "telos:ability/skull/ut-spring", "rarity": "royal" },
+        { "name": "Spring Seasoned Skull", "chance": 2.0, "id": "telos:ability/skull/ut-spring", "rarity": "royal", "shiny": true },
         { "name": "Trap Of Eggsellence", "chance": 2.0, "id": "telos:ability/trap/ut-eggsellence", "rarity": "royal" }
       ]
     },
