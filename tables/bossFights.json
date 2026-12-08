@@ -1,9 +1,4 @@
 {
-  "reminderBosses": [
-    "Asmodeus", "Seraphim", "True Seraph",
-    "Valerion", "Nebula", "Ophanim", "True Ophan",
-    "Cherubim", "Sylvaris", "Voided Omnipotent", "Raphael"
-  ],
   "shouts": [
     {
       "name": "Cherubim: Enough / Silence",
