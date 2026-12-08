@@ -1,0 +1,15 @@
+{
+  "reminderBosses": [
+    "Asmodeus", "Seraphim", "True Seraph",
+    "Valerion", "Nebula", "Ophanim", "True Ophan",
+    "Cherubim", "Sylvaris", "Voided Omnipotent", "Raphael"
+  ],
+  "shouts": [
+    {
+      "name": "Cherubim: Enough / Silence",
+      "regex": "(?i)[^A-Za-z0-9\\n]*cherubim[^A-Za-z0-9\\n]{0,8}(?<shout>enough|silence)[^A-Za-z0-9\\n]{0,4}",
+      "title": "{shout}!",
+      "subtitle": "Stop Attacking"
+    }
+  ]
+}

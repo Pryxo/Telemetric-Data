@@ -71,6 +71,14 @@
         { "from": 26, "name": "Third Phase" },
         { "from": 0, "name": "Arrows" }
       ]
+    },
+    {
+      "bosses": ["Cherubim"],
+      "stages": [
+        { "from": 61, "name": "First Phase" },
+        { "from": 21, "name": "Black Hole" },
+        { "from": 0, "name": "Desperation" }
+      ]
     }
   ],
   "portals": { "NEO_EDEN": "Neo Eden", "ONYXS_CASTLE": "Raphael's Castle", "ONYXS_CASTLE2": "Raphael's Chamber", "SHATTERS": "Rustborn Kingdom", "SHATTERS2": "Rustborn Kingdom Part 2", "SHATTERS3": "Rustborn Kingdom Part 3", "HARDMODE_CELESTIALS_PROVINCE": "Seraph's Domain", "HARDMODE_SHATTERS": "Dawn of Creation", "RETURN": "" },
