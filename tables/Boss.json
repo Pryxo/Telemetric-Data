@@ -11,6 +11,7 @@
   "bosses": [
     {
       "name": "Brakk",
+      "icon": "telos:material/boss/brakk",
       "positions": [
         { "x": 701, "y": 196, "z": 128 },
         { "x": 532, "y": 197, "z": 644 },
@@ -25,6 +26,7 @@
     },
     {
       "name": "Grimleaf",
+      "icon": "telos:material/boss/grimleaf",
       "positions": [
         { "x": -292, "y": 202, "z": -63 },
         { "x": -287, "y": 204, "z": 315 },
@@ -39,6 +41,7 @@
     },
     {
       "name": "Hellmesh",
+      "icon": "telos:material/boss/hellmesh",
       "plateKill": true,
       "killMessage": "FORCE INITIATING SLEEP CYCLE",
       "positions": [
@@ -52,6 +55,7 @@
     },
     {
       "name": "Nocs",
+      "icon": "telos:material/boss/nocs",
       "positions": [
         { "x": -60, "y": 215, "z": 37 },
         { "x": -111, "y": 211, "z": 99 }
@@ -63,6 +67,7 @@
     },
     {
       "name": "Gravesbane",
+      "icon": "telos:material/boss/gravesbane",
       "positions": [
         { "x": 108, "y": 171, "z": 288 },
         { "x": -103, "y": 169, "z": 334 }
@@ -226,6 +231,7 @@
     },
     {
       "name": "Luna",
+      "icon": "telos:material/boss/luna",
       "zone": "Radiant Isles",
       "positions": [
         { "x": 100408, "y": 103, "z": 100030 },
@@ -240,6 +246,7 @@
     },
     {
       "name": "Aurehog",
+      "icon": "telos:material/boss/aurehog",
       "zone": "Radiant Isles",
       "positions": [
         { "x": 100101, "y": 113, "z": 100305 },
@@ -287,6 +294,7 @@
     },
     {
       "name": "Oozul",
+      "icon": "telos:material/boss/oozul",
       "bossBarHash": -1907114029,
       "positions": [
         { "x": -424, "y": 205, "z": 91 }
@@ -298,6 +306,7 @@
     },
     {
       "name": "Vudu",
+      "icon": "telos:material/boss/vudu",
       "drops": [
         { "name": "Sharp Pain", "chance": 10.0, "id": "telos:weapon/staff/ut-sharp", "rarity": "gilded", "shiny": true },
         { "name": "Screech Of Silence", "chance": 10.0, "id": "telos:weapon/sceptre/ut-silence", "rarity": "gilded", "shiny": true }
@@ -395,6 +404,7 @@
     },
     {
       "name": "Eddie",
+      "icon": "telos:material/bosses/eddie",
       "dungeon": "Skull Cavern",
       "bossBarHash": -167372549,
       "drops": [
@@ -406,6 +416,7 @@
     },
     {
       "name": "Zhum",
+      "icon": "telos:material/bosses/zhum",
       "dungeon": "Thornwood Wargrove",
       "bossBarHash": -1381648356,
       "drops": [
@@ -418,6 +429,7 @@
     },
     {
       "name": "Drayruk",
+      "icon": "telos:material/bosses/drayruk",
       "dungeon": "Goblin Lair",
       "bossBarHash": -1659173216,
       "drops": [
@@ -430,6 +442,7 @@
     },
     {
       "name": "Miraj",
+      "icon": "telos:material/bosses/miraj",
       "dungeon": "Desert Temple",
       "bossBarHash": -973820290,
       "drops": [
@@ -441,6 +454,7 @@
     },
     {
       "name": "Khufu",
+      "icon": "telos:material/bosses/khufu",
       "dungeon": "Tomb Of Shadows",
       "bossBarHash": 230865898,
       "drops": [
@@ -453,6 +467,7 @@
     },
     {
       "name": "Choji",
+      "icon": "telos:material/bosses/choji",
       "dungeon": "Sakura Shrine",
       "bossBarHash": -167370627,
       "drops": [
@@ -464,6 +479,7 @@
     },
     {
       "name": "Flora",
+      "icon": "telos:material/bosses/flora",
       "dungeon": "Secluded Woodland",
       "bossBarHash": 291455870,
       "drops": [
@@ -476,6 +492,7 @@
     },
     {
       "name": "Malfas",
+      "icon": "telos:material/bosses/malfas",
       "dungeon": "Abyss Of Demons",
       "bossBarHash": -1019671711,
       "drops": [
@@ -488,6 +505,7 @@
     },
     {
       "name": "Heptavius",
+      "icon": "telos:material/bosses/heptavius",
       "dungeon": "Undead Lair",
       "bossBarHash": -1659169372,
       "drops": [
@@ -500,6 +518,7 @@
     },
     {
       "name": "Arctic Colossus",
+      "icon": "telos:material/bosses/arctic_colossus",
       "dungeon": "Ice Cave",
       "bossBarHash": -1659167450,
       "drops": [
@@ -512,6 +531,7 @@
     },
     {
       "name": "Oog",
+      "icon": "telos:material/bosses/frostgaze",
       "dungeon": "Dwarven Frostkeep",
       "bossBarHash": -1659168411,
       "drops": [
@@ -524,6 +544,7 @@
     },
     {
       "name": "Magnus",
+      "icon": "telos:material/bosses/magnus",
       "dungeon": "Treasure Cave",
       "bossBarHash": -1659166489,
       "drops": [
@@ -536,6 +557,7 @@
     },
     {
       "name": "Pyro",
+      "icon": "telos:material/bosses/pyro",
       "dungeon": "Depths Of Purgatory",
       "bossBarHash": -1253198526,
       "drops": [
@@ -548,6 +570,7 @@
     },
     {
       "name": "Thalor",
+      "icon": "telos:material/bosses/thalor",
       "dungeon": "Frozen Ruins",
       "bossBarHash": -1621485232,
       "drops": [
@@ -560,6 +583,7 @@
     },
     {
       "name": "Ashenclaw",
+      "icon": "telos:material/bosses/ashenclaw",
       "dungeon": "Kobold's Den",
       "bossBarHash": -167373510,
       "drops": [
@@ -572,6 +596,7 @@
     },
     {
       "name": "Corvack",
+      "icon": "telos:material/bosses/corvack",
       "dungeon": "Corvus Crypt",
       "bossBarHash": 832610318,
       "drops": [
@@ -584,6 +609,7 @@
     },
     {
       "name": "Omnipotent",
+      "icon": "telos:material/bosses/omnipotent",
       "dungeon": "Omnipotent's Citadel",
       "bossBarHash": -1254007688,
       "drops": [
@@ -605,6 +631,7 @@
     },
     {
       "name": "Prismara",
+      "icon": "telos:material/bosses/prismara",
       "dungeon": "Fungal Cavern",
       "bossBarHash": -708336010,
       "drops": [
@@ -618,6 +645,7 @@
     },
     {
       "name": "Thalassar",
+      "icon": "telos:material/bosses/thalassar",
       "dungeon": "Corsair's Conductorium",
       "bossBarHash": -1621744702,
       "drops": [
@@ -631,6 +659,7 @@
     },
     {
       "name": "Kurvaros",
+      "icon": "telos:material/bosses/kurvaros",
       "dungeon": "Anubis Lair",
       "bossBarHash": -342534076,
       "drops": [
@@ -644,6 +673,7 @@
     },
     {
       "name": "Malthar",
+      "icon": "telos:material/bosses/malthar",
       "dungeon": "Tartarus",
       "bossBarHash": 1420701227,
       "drops": [
@@ -656,6 +686,7 @@
     },
     {
       "name": "Silex",
+      "icon": "telos:material/bosses/silex",
       "dungeon": "Cultist's Hideout",
       "bossBarHash": -1643392642,
       "drops": [
@@ -669,6 +700,7 @@
     },
     {
       "name": "Loa",
+      "icon": "telos:material/bosses/loa",
       "dungeon": "Illarius' Hideout",
       "bossBarHash": -1382454635,
       "drops": [
@@ -683,6 +715,7 @@
     },
     {
       "name": "Dark Champion",
+      "icon": "telos:material/bosses/onyx_guardian",
       "dungeon": "Raphael's Castle",
       "bossBarHash": 2131893865,
       "drops": [
@@ -695,7 +728,7 @@
     {
       "name": "Raphael",
       "dungeon": "Raphael's Chamber",
-      "icon": "telos:material/pet/onyx",
+      "icon": "telos:material/bosses/onyx",
       "bossBarHash": 254038329,
       "positions": [
         { "x": -15, "y": 243, "z": 88 }
@@ -718,6 +751,7 @@
     },
     {
       "name": "Valerion",
+      "icon": "telos:material/bosses/valerion",
       "dungeon": "Rustborn Kingdom: Part I",
       "bossBarHash": -132746136,
       "drops": [
@@ -729,6 +763,7 @@
     },
     {
       "name": "Nebula",
+      "icon": "telos:material/bosses/nebula",
       "dungeon": "Rustborn Kingdom: Part II",
       "bossBarHash": -829226362,
       "drops": [
@@ -739,6 +774,7 @@
     },
     {
       "name": "Ophanim",
+      "icon": "telos:material/bosses/ophanim",
       "dungeon": "Rustborn Kingdom: Part III",
       "bossBarHash": -132585649,
       "drops": [
@@ -751,6 +787,7 @@
     },
     {
       "name": "True Ophan",
+      "icon": "telos:material/bosses/true_ophanim",
       "dungeon": "Dawn Of Creation",
       "bossBarHash": -132915272,
       "pityOnly": ["The Pendant of Sin"],
@@ -771,6 +808,7 @@
     },
     {
       "name": "Aetheris",
+      "icon": "telos:material/bosses/aetheris",
       "dungeon": "Aurora Sanctum",
       "bossBarHash": -828991878,
       "drops": [
@@ -784,6 +822,7 @@
     },
     {
       "name": "Solarflare",
+      "icon": "telos:material/bosses/solarflare",
       "dungeon": "Aviary",
       "bossBarHash": 1824190226,
       "drops": [
@@ -797,6 +836,7 @@
     },
     {
       "name": "Apostle",
+      "icon": "telos:material/bosses/apostle",
       "dungeon": "Neo Eden",
       "bossBarHash": -1329808852,
       "drops": [
@@ -807,6 +847,7 @@
     },
     {
       "name": "Hierophant",
+      "icon": "telos:material/bosses/hierophant",
       "dungeon": "Neo Eden",
       "bossBarHash": -1329807891,
       "drops": [
@@ -817,6 +858,7 @@
     },
     {
       "name": "Cherubim",
+      "icon": "telos:material/bosses/cherubim",
       "dungeon": "Neo Eden",
       "bossBarHash": -132588532,
       "drops": [
@@ -831,6 +873,7 @@
     },
     {
       "name": "Kairos",
+      "icon": "telos:material/bosses/kairos",
       "dungeon": "Midnight Stronghold",
       "bossBarHash": 290925398,
       "drops": [
@@ -845,6 +888,7 @@
     },
     {
       "name": "Oblivion",
+      "icon": "telos:material/bosses/oblivion",
       "dungeon": "Valley Of The Lost",
       "bossBarHash": -77383762,
       "drops": [
@@ -882,6 +926,7 @@
     },
     {
       "name": "Sylvaris",
+      "icon": "telos:material/bosses/sylvaris",
       "dungeon": "Dreadwood Thicket",
       "bossBarHash": 230903377,
       "drops": [
@@ -895,6 +940,7 @@
     },
     {
       "name": "Unrest",
+      "icon": "telos:material/bosses/unrest",
       "dungeon": "Resounding Ruins",
       "bossBarHash": 1301379752,
       "drops": [
@@ -911,6 +957,7 @@
     },
     {
       "name": "Asmodeus",
+      "icon": "telos:material/bosses/asmodeus",
       "dungeon": "Celestial's Province",
       "bossBarHash": -1622067598,
       "drops": [
@@ -922,6 +969,7 @@
     },
     {
       "name": "Seraphim",
+      "icon": "telos:material/bosses/seraphim",
       "dungeon": "Celestial's Province",
       "bossBarHash": -1643406096,
       "drops": [
@@ -934,6 +982,7 @@
     },
     {
       "name": "True Seraph",
+      "icon": "telos:material/bosses/true_seraphim",
       "dungeon": "Seraph's Domain",
       "bossBarHash": -1643245609,
       "pityOnly": ["The Holy Cross"],
