@@ -639,8 +639,8 @@
         { "name": "Crystal Shield", "chance": 2.0, "id": "telos:ability/shield/ut-crystal", "rarity": "royal", "shiny": true },
         { "name": "Crystal Boots", "chance": 2.0, "id": "telos:armour/magical/boots/ut-fungal", "rarity": "royal", "shiny": true },
         { "name": "Amethyst Wormpiercer", "chance": 0.8, "id": "telos:weapon/bow/ut-amethyst", "rarity": "bloodshot" },
-        { "name": "Minobi", "chance": 0.4, "id": "telos:pet/fungal_cavern" },
-        { "name": "Mycohawk", "chance": 0.4, "id": "telos:mount/fungal_cavern" }
+        { "name": "Minobi", "chance": 0.4, "id": "telos:pet/crystal_tunnel" },
+        { "name": "Mycohawk", "chance": 0.4, "id": "telos:mount/crystal_tunnel" }
       ]
     },
     {
