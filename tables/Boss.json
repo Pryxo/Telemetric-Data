@@ -632,7 +632,7 @@
     {
       "name": "Prismara",
       "icon": "telos:material/bosses/prismara",
-      "dungeon": "Fungal Cavern",
+      "dungeon": "Crystal Tunnel",
       "bossBarHash": -708336010,
       "drops": [
         { "name": "Crystal Trap", "chance": 2.0, "id": "telos:ability/trap/ut-crystal", "rarity": "royal", "shiny": true },
