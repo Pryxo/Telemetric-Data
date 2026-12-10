@@ -36,7 +36,7 @@
       ],
       "drops": [
         { "name": "Leafal Star", "chance": 33.0, "id": "telos:ability/star/ut-leafal", "rarity": "irradiated", "shiny": true },
-        { "name": "Rooted Identity", "chance": 33.0, "id": "telos:armour/light/helmet/ut-rooted", "rarity": "irradiated" }
+        { "name": "Rooted Identity", "chance": 33.0, "id": "telos:armour/light/helmet/ut-rooted", "rarity": "irradiated", "shiny": true }
       ]
     },
     {
@@ -61,7 +61,7 @@
         { "x": -111, "y": 211, "z": 99 }
       ],
       "drops": [
-        { "name": "Icy Grasp", "chance": 10.0, "id": "telos:weapon/katana/ut-grasp", "rarity": "gilded" },
+        { "name": "Icy Grasp", "chance": 10.0, "id": "telos:weapon/katana/ut-grasp", "rarity": "gilded", "shiny": true },
         { "name": "Frozen Bearhide", "chance": 10.0, "id": "telos:armour/light/chestplate/ut-bearhide", "rarity": "gilded", "shiny": true }
       ]
     },
@@ -471,7 +471,7 @@
       "dungeon": "Sakura Shrine",
       "bossBarHash": -167370627,
       "drops": [
-        { "name": "Kendo Stick", "chance": 33.0, "id": "telos:weapon/katana/ut-kendo", "rarity": "irradiated" },
+        { "name": "Kendo Stick", "chance": 33.0, "id": "telos:weapon/katana/ut-kendo", "rarity": "irradiated", "shiny": true },
         { "name": "Choji's Tunic", "chance": 33.0, "id": "telos:armour/light/chestplate/ut-tunic", "rarity": "irradiated", "shiny": true },
         { "name": "Yin Yang", "chance": 2.0, "id": "telos:pet/sakura_shrine" },
         { "name": "Zenpanda", "chance": 2.0, "id": "telos:mount/sakura_shrine" }

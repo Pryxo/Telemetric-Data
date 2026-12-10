@@ -83,6 +83,24 @@
       ]
     },
     {
+      "bosses": ["Nebula"],
+      "stages": [
+        { "from": 76, "name": "Phase 1" },
+        { "from": 75, "name": "Voided Pillars 1" },
+        { "from": 41, "name": "Phase 2" },
+        { "from": 40, "name": "Voided Pillars 2" },
+        { "from": 0, "name": "Phase 3" }
+      ]
+    },
+    {
+      "bosses": ["Valerion"],
+      "stages": [
+        { "from": 51, "name": "Phase 1" },
+        { "from": 26, "name": "Phase 2" },
+        { "from": 0, "name": "Phase 3" }
+      ]
+    },
+    {
       "bosses": ["Cherubim"],
       "stages": [
         { "from": 61, "name": "Lion1/Ox1/Eagle1" },
