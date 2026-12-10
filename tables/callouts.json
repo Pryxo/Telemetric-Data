@@ -44,12 +44,13 @@
     {
       "bosses": ["Voided Omnipotent"],
       "stages": [
-        { "from": 100, "name": "Unchaining" },
-        { "from": 86, "name": "Second Phase" },
-        { "from": 66, "name": "Chase" },
-        { "from": 31, "name": "Snakes/Pillars/Black Holes" },
+        { "from": 100, "name": "Intro" },
+        { "from": 61, "name": "Snakes/Pillars/Black Holes" },
+        { "from": 31, "name": "Chase" },
         { "from": 16, "name": "Bells" },
-        { "from": 0, "name": "Desperation" }
+        { "from": 15, "name": "Not So Fast" },
+        { "from": 1, "name": "Ragnar Triangle" },
+        { "from": 0, "name": "Void Storm" }
       ]
     },
     {
@@ -73,10 +74,20 @@
       ]
     },
     {
+      "bosses": ["Unrest"],
+      "stages": [
+        { "from": 76, "name": "Slam/Dash" },
+        { "from": 51, "name": "4Split/Cube" },
+        { "from": 26, "name": "Vortex Dash" },
+        { "from": 0, "name": "Sculk Arena" }
+      ]
+    },
+    {
       "bosses": ["Cherubim"],
       "stages": [
-        { "from": 61, "name": "First Phase" },
-        { "from": 21, "name": "Black Hole" },
+        { "from": 61, "name": "Lion1/Ox1/Eagle1" },
+        { "from": 60, "name": "Cherubic Dimension" },
+        { "from": 21, "name": "Lion2/Ox2/Eagle2" },
         { "from": 0, "name": "Desperation" }
       ]
     }
