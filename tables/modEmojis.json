@@ -152,7 +152,7 @@
       {"code": ":fire:", "glyph": "\uf4c5"},
       {"code": ":polite_stare:", "glyph": "\uf499"},
       {"code": ":verne_stare:", "glyph": "\uf49a"},
-      {"code": ":smile2:", "glyph": "\uf49b"},
+      {"code": ":aga:", "glyph": "\uf49b", "aliases": [":smile2:"]},
       {"code": ":valorsweat:", "glyph": "\uf49c"},
       {"code": ":clueless:", "glyph": "\uf49d"},
       {"code": ":brilliant:", "glyph": "\uf49e"},
