@@ -56,9 +56,9 @@
     {
       "bosses": ["Raphael"],
       "stages": [
-        { "from": 77, "name": "First Phase" },
+        { "from": 76, "name": "First Phase" },
         { "from": 75, "name": "Memorise" },
-        { "from": 52, "name": "Swords/Beams" },
+        { "from": 51, "name": "Swords/Beams" },
         { "from": 50, "name": "Bell" },
         { "from": 16, "name": "Dash/Denmark/Tridents" },
         { "from": 0, "name": "Desperation" }
