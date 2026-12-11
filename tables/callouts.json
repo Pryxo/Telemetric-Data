@@ -77,9 +77,9 @@
       "bosses": ["Unrest"],
       "stages": [
         { "from": 76, "name": "Slam/Dash" },
-        { "from": 51, "name": "4Split/Cube" },
-        { "from": 26, "name": "Vortex Dash" },
-        { "from": 0, "name": "Sculk Arena" }
+        { "from": 51, "name": "Cube/Cells" },
+        { "from": 26, "name": "Vortex" },
+        { "from": 0, "name": "Desperation" }
       ]
     },
     {
