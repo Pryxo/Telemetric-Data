@@ -295,10 +295,6 @@
     {
       "name": "Oozul",
       "icon": "telos:material/boss/oozul",
-      "bossBarHash": -1907114029,
-      "positions": [
-        { "x": -424, "y": 205, "z": 91 }
-      ],
       "drops": [
         { "name": "Skull Shaped Slime", "chance": 10.0, "id": "telos:ability/skull/ut-slime", "rarity": "gilded", "shiny": true},
         { "name": "Sacrificial Vow", "chance": 10.0, "id": "telos:armour/heavy/helmet/ut-vow", "rarity": "gilded", "shiny": true }
