@@ -190,7 +190,7 @@
       {"code": ":idk:", "glyph": "\uf4bf"},
       {"code": ":thumbup:", "glyph": "\uf4c0"}
     ] },
-    { "name": "Melinoe", "icon": "textures/gui/emoji/melinoe.png", "emojis": [
+    { "name": "Telemetric", "icon": "textures/gui/emoji/telemetric.png", "emojis": [
       {"code": ":glungus:", "image": "telemetric/glungus.png"},
       {"code": ":shiny:", "image": "telemetric/shiny.gif"}
     ] }
