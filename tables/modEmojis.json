@@ -191,7 +191,8 @@
       {"code": ":thumbup:", "glyph": "\uf4c0"}
     ] },
     { "name": "Melinoe", "icon": "textures/gui/emoji/melinoe.png", "emojis": [
-      {"code": ":glungus:", "image": "telemetric/glungus.png"}
+      {"code": ":glungus:", "image": "telemetric/glungus.png"},
+      {"code": ":shiny:", "image": "telemetric/shiny.png"}
     ] }
   ]
 }
