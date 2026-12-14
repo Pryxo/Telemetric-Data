@@ -192,6 +192,8 @@
     ] },
     { "name": "Telemetric", "icon": "textures/gui/emoji/telemetric.png", "emojis": [
       {"code": ":glungus:", "image": "telemetric/glungus.png"},
+      {"code": ":phillip:", "image": "telemetric/phillip.png"},
+      {"code": ":OhTheMisery:", "image": "telemetric/OhTheMisery.png"},
       {"code": ":shiny:", "image": "telemetric/shiny.gif"}
     ] }
   ]
