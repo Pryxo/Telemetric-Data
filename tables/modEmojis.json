@@ -192,7 +192,7 @@
     ] },
     { "name": "Melinoe", "icon": "textures/gui/emoji/melinoe.png", "emojis": [
       {"code": ":glungus:", "image": "telemetric/glungus.png"},
-      {"code": ":shiny:", "image": "telemetric/shiny.png"}
+      {"code": ":shiny:", "image": "telemetric/shiny.gif"}
     ] }
   ]
 }
